@@ -8,7 +8,7 @@ DropCapability=ALL
 Environment=NGINX_PORT=8080
 Environment=DEFAULT_PORT=51820
 Environment=DEFAULT_DNS=1.1.1.1,8.8.8.8
-Image=docker.io/alexishw/amneziawg-web-ui:latest
+Image=ghcr.io/citius/amneziawg-web-ui:latest
 Mount=type=bind,source=/home/podman/.local/share/amneziawg-web-ui/data,destination=/etc/amnezia
 PublishPort=8080:8080/tcp
 PublishPort=51820:51820/udp
